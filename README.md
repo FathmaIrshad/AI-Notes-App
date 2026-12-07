@@ -4,7 +4,7 @@ live Vercel URL= https://ai-notes-app-amber.vercel.app/login
 
 A modern, full-stack MERN note-taking application enhanced with **Google Gemini AI** for automatic tag extraction and instant content summarization. Built with secure JWT authentication, password hashing, and a responsive Tailwind CSS interface.
 
-🔗 **[Live Demo](#)** *(Add your Vercel/Netlify link here once deployed)*
+🔗 https://ai-notes-app-amber.vercel.app/login
 
 ---
 
