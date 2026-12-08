@@ -1,4 +1,3 @@
-live Vercel URL= https://ai-notes-app-amber.vercel.app/login
 
 # ✨ AI-Powered Full-Stack Notes App
 
