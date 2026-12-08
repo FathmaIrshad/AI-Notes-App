@@ -9,11 +9,10 @@ A modern, full-stack MERN note-taking application enhanced with **Google Gemini 
 
 ## 📸 Screenshots & Demo
 
-> *Tip: Replace these placeholders with actual screenshots or short screen-recording GIFs of your app.*
 
 | Home Dashboard & Search | AI Auto-Tagging & Summarization |
 | :---: | :---: |
-| ![Dashboard Screenshot](./screenshots/dashboard.png) | ![AI Features GIF](./screenshots/ai-demo.gif) |
+| ![Dashboard Screenshot](./screenshots/dashboard.gif) | ![AI Features GIF](./screenshots/ai-demo.gif) |
 
 ---
 
